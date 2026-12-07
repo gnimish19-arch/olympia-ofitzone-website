@@ -1,0 +1,431 @@
+/* ==========================================================================
+   OLYMPIA OFITZONE — Motion Graphics, Keyframes & Scroll Reveals
+   GPU-composited animations + full prefers-reduced-motion support
+   ========================================================================== */
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes river-flow {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -12;
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-slow-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes float-gentle-alt {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(0, 8px, 0) rotate(4deg);
+  }
+}
+
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+@keyframes dock-drop-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -24px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-word-pop {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0) rotate(var(--word-tilt, -1.5deg));
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+}
+
+@keyframes hero-frame-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes stroke-draw {
+  from {
+    stroke-dashoffset: var(--stroke-len, 300);
+    opacity: 0;
+  }
+  20% {
+    opacity: var(--stroke-opacity, 0.9);
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: var(--stroke-opacity, 0.9);
+  }
+}
+
+@keyframes panel-fade-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes image-settle {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes star-pop {
+  0% {
+    transform: scale(0.85) rotate(0deg);
+  }
+  55% {
+    transform: scale(1.15) rotate(-8deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes check-pop {
+  from {
+    transform: scale(0) rotate(-30deg);
+  }
+  to {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes confetti-burst {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0) rotate(0deg);
+    opacity: 1;
+  }
+  45% {
+    transform: translate3d(calc(var(--cx) * 0.72), calc(var(--cy) * 0.72), 0) scale(1.15) rotate(calc(var(--cr) * 0.7));
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--cx), var(--cy), 0) scale(0.9) rotate(var(--cr));
+    opacity: 0;
+  }
+}
+
+@keyframes lightbox-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes lightbox-pop {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Continuous GPU-composited utility classes */
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-river-flow {
+  animation: river-flow 2.8s linear infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 24s linear infinite;
+}
+
+.animate-spin-slow-reverse {
+  animation: spin-slow-reverse 34s linear infinite;
+}
+
+.animate-float-gentle {
+  animation: float-gentle 4.8s ease-in-out infinite;
+}
+
+.animate-float-gentle-alt {
+  animation: float-gentle-alt 5.4s ease-in-out infinite;
+}
+
+.animate-radar-pulse {
+  animation: radar-pulse 1.9s ease-out infinite;
+}
+
+/* Page-load hero choreography */
+.dock-shell {
+  animation: dock-drop-in 0.55s var(--ease-spring) both;
+}
+
+.hero-eyebrow {
+  animation: hero-fade-up 0.55s var(--ease-expo) 0.04s both;
+}
+
+.hero-word {
+  display: inline-block;
+  margin-right: 0.24em;
+  position: relative;
+  animation: hero-word-pop 0.65s var(--ease-spring) var(--word-delay, 0.06s) both;
+}
+
+.hero-word:last-child {
+  margin-right: 0;
+}
+
+.hero-lead {
+  animation: hero-fade-up 0.65s var(--ease-expo) 0.28s both;
+}
+
+.hero-actions {
+  animation: hero-fade-up 0.65s var(--ease-expo) 0.36s both;
+}
+
+.hero-showcase-entry {
+  animation: hero-frame-rise 0.72s var(--ease-spring) 0.26s both;
+}
+
+.svg-draw-path {
+  stroke-dasharray: var(--stroke-len, 300);
+  stroke-dashoffset: var(--stroke-len, 300);
+  animation: stroke-draw var(--draw-dur, 0.85s) var(--ease-expo) var(--draw-delay, 0.55s) forwards;
+}
+
+.panel-enter {
+  animation: panel-fade-enter 0.22s var(--ease-expo) both;
+}
+
+.gallery-card-fade {
+  animation: lightbox-fade 0.26s var(--ease-expo) both;
+}
+
+.panel-image-settle {
+  animation: image-settle 0.58s var(--ease-expo) both;
+}
+
+.confirmation-check-pop {
+  animation: check-pop 0.45s var(--ease-spring) both;
+}
+
+.confetti-piece {
+  position: absolute;
+  display: block;
+  border-radius: 2px;
+  animation: confetti-burst 0.95s var(--ease-expo) var(--cd, 0s) forwards;
+}
+
+/* IntersectionObserver scroll reveals */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 0.55s var(--ease-expo), transform 0.6s var(--ease-spring);
+}
+
+.reveal.reveal-left {
+  transform: translate3d(-12px, 0, 0);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.timeline-rail {
+  transform: scaleY(0);
+  transform-origin: top center;
+  transition: transform 0.9s var(--ease-expo);
+}
+
+.timeline-rail.is-visible {
+  transform: scaleY(1);
+}
+
+.milestone-dot {
+  transform: scale(0);
+  transition: transform 0.45s var(--ease-spring);
+}
+
+.milestone-row.is-visible .milestone-dot {
+  transform: scale(1);
+}
+
+.wave-accent-path {
+  stroke-dasharray: 280;
+  stroke-dashoffset: 190;
+  transition: stroke-dashoffset 1.2s var(--ease-expo);
+}
+
+.wave-accent-path.is-visible {
+  stroke-dashoffset: 0;
+}
+
+/* Spring-feel button & interactive micro-physics */
+.spring-btn {
+  transition:
+    transform 0.28s var(--ease-spring),
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.spring-btn:hover {
+  transform: translate3d(0, -1.5px, 0) scale(1.04);
+}
+
+.spring-btn:active {
+  transform: translate3d(0, 0, 0) scale(0.96);
+}
+
+.spring-card-btn {
+  transition:
+    transform 0.28s var(--ease-spring),
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.spring-card-btn:hover {
+  transform: translate3d(0, -3px, 0) scale(1.02);
+}
+
+.spring-card-btn:active {
+  transform: translate3d(0, 0, 0) scale(0.97);
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-river-flow,
+  .animate-spin-slow,
+  .animate-spin-slow-reverse,
+  .animate-float-gentle,
+  .animate-float-gentle-alt,
+  .animate-radar-pulse,
+  .dock-shell,
+  .hero-eyebrow,
+  .hero-word,
+  .hero-lead,
+  .hero-actions,
+  .hero-showcase-entry,
+  .svg-draw-path,
+  .panel-enter,
+  .panel-image-settle,
+  .confirmation-check-pop,
+  .confetti-piece {
+    animation: none !important;
+  }
+
+  .svg-draw-path {
+    stroke-dashoffset: 0;
+    opacity: 0.9;
+  }
+
+  .reveal,
+  .timeline-rail,
+  .milestone-dot,
+  .wave-accent-path {
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+    transition: none !important;
+  }
+
+  .spring-btn:hover,
+  .spring-btn:active,
+  .spring-card-btn:hover,
+  .spring-card-btn:active {
+    transform: none;
+  }
+}

@@ -1,0 +1,1268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OLYMPIA OFITZONE — Health &amp; Fitness Centres Across Lucknow</title>
+    <meta
+      name="description"
+      content="Olympia Fitness Zone (OFITZONE) — Lucknow's largest gym and wellness network since 2000. Explore 18 centers across Lucknow, strength &amp; conditioning programs, and contact us for membership enquiries."
+    />
+    <meta property="og:title" content="OLYMPIA OFITZONE — Health &amp; Fitness Centres Across Lucknow" />
+    <meta
+      property="og:description"
+      content="25,000+ members across 18 Lucknow centers. Strength training, functional conditioning, personal coaching, and mindful wellness since 2000."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Wix+Madefor+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/animations.css" />
+  </head>
+  <body>
+    <!-- SECTION 1: Floating Header Dock -->
+    <header class="header-wrap">
+      <div class="dock-shell" id="dock-shell">
+        <div class="dock-bar">
+          <!-- Brand Mark -->
+          <a href="#top" class="dock-brand-link" aria-label="Olympia Ofitzone Home">
+            <span class="olympia-brand">
+              <svg
+                viewBox="0 0 100 100"
+                class="olympia-emblem olympia-emblem--sm"
+                role="img"
+                aria-label="Olympia Ofitzone emblem"
+              >
+                <rect width="100" height="100" rx="16" fill="#141312" />
+                <path
+                  d="M 24 43 C 26 20 37 11 50 11 C 63 11 74 20 76 43 L 64 43 C 62 28 57 22 50 22 C 43 22 38 28 36 43 Z"
+                  fill="#E11D1D"
+                />
+                <path
+                  d="M 24 57 C 26 80 37 89 50 89 C 63 89 74 80 76 57 L 64 57 C 62 72 57 78 50 78 C 43 78 38 72 36 57 Z"
+                  fill="#E11D1D"
+                />
+                <text
+                  x="50"
+                  y="55.5"
+                  text-anchor="middle"
+                  fill="#FFFFFF"
+                  font-size="14.5"
+                  font-weight="800"
+                  font-family="Georgia, 'Times New Roman', serif"
+                  letter-spacing="0.8"
+                >
+                  OFITZONE
+                </text>
+              </svg>
+              <span class="olympia-wordmark olympia-wordmark--sm">OLYMPIA OFITZONE</span>
+            </span>
+          </a>
+
+          <!-- Desktop Standard HTML Navigation Links -->
+          <nav class="dock-nav" id="dock-nav" aria-label="Primary navigation">
+            <span class="dock-nav__pill" id="dock-nav-pill" aria-hidden="true"></span>
+            <a href="#programs" class="dock-nav__link">Programs</a>
+            <a href="#gallery" class="dock-nav__link">Gallery</a>
+            <a href="#story" class="dock-nav__link">Story</a>
+            <a href="#centers" class="dock-nav__link">Centers</a>
+            <a href="#contact" class="dock-nav__link">Contact</a>
+          </nav>
+
+          <!-- Primary Action + Mobile Menu Trigger -->
+          <div class="dock-actions">
+            <a href="#contact" class="dock-cta spring-btn" id="dock-enquire-cta">
+              Enquire Now
+            </a>
+            <button
+              type="button"
+              class="dock-menu-btn"
+              id="mobile-menu-btn"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-drawer"
+            >
+              <svg
+                id="mobile-menu-icon"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Slide-Down Drawer -->
+        <div class="mobile-drawer" id="mobile-drawer" hidden>
+          <div class="mobile-drawer__inner">
+            <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
+              <a href="#programs" class="mobile-drawer__link">Programs</a>
+              <a href="#gallery" class="mobile-drawer__link">Gallery</a>
+              <a href="#story" class="mobile-drawer__link">Story</a>
+              <a href="#centers" class="mobile-drawer__link">Centers</a>
+              <a href="#contact" class="mobile-drawer__link">Contact</a>
+              <a href="#contact" class="mobile-drawer__cta spring-btn">Enquire Now</a>
+            </nav>
+          </div>
+        </div>
+
+        <!-- Scroll Progress Ribbon -->
+        <div class="scroll-progress-wrap">
+          <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECTION 2: Warm Luminous Hero & Kinetic Lucknow Marquee -->
+      <section id="top" class="hero-section">
+        <div class="hero-card hero-earth-gradient">
+          <!-- Ambient Motion Graphics Backdrop -->
+          <div class="hero-backdrop" aria-hidden="true">
+            <div class="hero-glow-ochre animate-float-gentle"></div>
+            <div class="hero-glow-sage animate-float-gentle-alt"></div>
+
+            <!-- Left orbiting barbell plate geometry -->
+            <svg viewBox="0 0 180 180" class="hero-orbit-left animate-spin-slow">
+              <circle
+                cx="90"
+                cy="90"
+                r="76"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+                stroke-dasharray="4 7"
+              />
+              <circle cx="90" cy="90" r="50" fill="none" stroke="currentColor" stroke-width="1" />
+              <circle cx="90" cy="14" r="5" fill="#C83226" fill-opacity="0.65" />
+              <circle cx="152" cy="130" r="4" fill="#8EA38B" fill-opacity="0.85" />
+            </svg>
+
+            <!-- Right counter-rotating orbit -->
+            <svg viewBox="0 0 200 200" class="hero-orbit-right animate-spin-slow-reverse">
+              <circle
+                cx="100"
+                cy="100"
+                r="82"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+                stroke-dasharray="2 9"
+              />
+              <rect
+                x="64"
+                y="64"
+                width="72"
+                height="72"
+                rx="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.1"
+                transform="rotate(22 100 100)"
+              />
+              <circle cx="182" cy="100" r="5.5" fill="#C99252" fill-opacity="0.75" />
+            </svg>
+
+            <!-- Left floating heartbeat wave -->
+            <svg viewBox="0 0 140 44" class="hero-heartbeat animate-float-gentle">
+              <path
+                d="M 4 24 L 30 24 L 42 8 L 56 38 L 70 14 L 82 28 L 94 24 L 136 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="svg-draw-path"
+                style="--stroke-len: 220; --draw-dur: 1.2s; --draw-delay: 0.4s; --stroke-opacity: 1"
+              />
+            </svg>
+
+            <!-- Right floating dumbbell glyph -->
+            <svg viewBox="0 0 88 52" class="hero-dumbbell animate-float-gentle-alt">
+              <rect x="10" y="12" width="8" height="28" rx="4" fill="currentColor" />
+              <rect x="21" y="16" width="6" height="20" rx="3" fill="currentColor" />
+              <rect x="27" y="23" width="34" height="6" rx="3" fill="currentColor" />
+              <rect x="61" y="16" width="6" height="20" rx="3" fill="currentColor" />
+              <rect x="70" y="12" width="8" height="28" rx="4" fill="#C83226" fill-opacity="0.65" />
+            </svg>
+          </div>
+
+          <!-- Centered Editorial Proposition -->
+          <div class="hero-content">
+            <p class="hero-eyebrow">
+              Lucknow's Largest Fitness Network · Est. 2000 · 18 Centers
+            </p>
+
+            <h1 class="hero-title">
+              <span class="hero-word" style="--word-delay: 0.06s; --word-tilt: -1.5deg">Train</span>
+              <span class="hero-word" style="--word-delay: 0.115s; --word-tilt: 1.5deg">grounded.</span>
+              <span class="hero-word" style="--word-delay: 0.17s; --word-tilt: -1.5deg">Grow</span>
+              <span class="hero-word" style="--word-delay: 0.225s; --word-tilt: 1.5deg">
+                stronger
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 220 18"
+                  preserveAspectRatio="none"
+                  class="playful-underline"
+                >
+                  <path
+                    d="M 4 12 C 58 3, 152 2, 216 11"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4.5"
+                    stroke-linecap="round"
+                    class="svg-draw-path"
+                    style="--stroke-len: 230; --draw-dur: 0.85s; --draw-delay: 0.55s; --stroke-opacity: 0.9"
+                  />
+                  <path
+                    d="M 28 15 C 88 10, 148 9, 198 14"
+                    fill="none"
+                    stroke="#C99252"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    class="svg-draw-path"
+                    style="--stroke-len: 190; --draw-dur: 0.7s; --draw-delay: 0.75s; --stroke-opacity: 0.75"
+                  />
+                </svg>
+              </span>
+              <span class="hero-word" style="--word-delay: 0.28s; --word-tilt: -1.5deg">every</span>
+              <span class="hero-word" style="--word-delay: 0.335s; --word-tilt: 1.5deg">day.</span>
+            </h1>
+
+            <p class="hero-lead">
+              Built for Lucknow's students, athletes, lifters, and everyday movers.
+              Step into warm, well-equipped neighborhood floors backed by 26 years of coaching.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn-hero-primary spring-btn">
+                Enquire Now
+                <svg
+                  class="btn-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#centers" class="btn-hero-secondary spring-btn">
+                <svg
+                  class="btn-pin"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Explore Centers
+              </a>
+            </div>
+          </div>
+
+          <!-- Clean Centered Focal Showcase Frame + Spinning Editorial Stamp -->
+          <div class="hero-showcase-outer">
+            <div class="hero-showcase-align">
+              <div class="hero-showcase-parallax" id="hero-showcase-parallax">
+                <div class="hero-showcase-frame hero-showcase-entry">
+                  <div class="hero-stamp-pos">
+                    <div class="rotating-stamp rotating-stamp--dark" aria-hidden="true">
+                      <svg viewBox="0 0 120 120" class="rotating-stamp__svg animate-spin-slow">
+                        <defs>
+                          <path
+                            id="stamp-circle-26-dark"
+                            d="M 60, 60 m -43, 0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0"
+                          />
+                        </defs>
+                        <text
+                          fill="currentColor"
+                          font-size="10.2"
+                          font-weight="600"
+                          letter-spacing="2.3"
+                          class="rotating-stamp__text"
+                        >
+                          <textPath href="#stamp-circle-26-dark">
+                            EST. 2000 • LUCKNOW • 18 CENTERS •
+                          </textPath>
+                        </text>
+                      </svg>
+                      <div class="rotating-stamp__center">
+                        <span class="rotating-stamp__top">26</span>
+                        <span class="rotating-stamp__bottom">YEARS</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="hero-photo-box">
+                    <img
+                      src="./assets/images/branches/tedhipuliya-0.jpg"
+                      alt="Olympia Ofitzone Tedhipuliya training floor with warm wood columns and commercial strength machines"
+                      loading="eager"
+                      referrerpolicy="no-referrer"
+                      data-safe-img
+                      class="hero-photo-img"
+                    />
+                    <div class="hero-photo-scrim"></div>
+                    <div class="hero-photo-caption">
+                      <div>
+                        <p class="hero-photo-meta">
+                          Live Healthy With Us · 5:30 AM – 10:00 PM
+                        </p>
+                        <p class="hero-photo-headline">
+                          Strength · Cardio · Functional Turf · Coaching
+                        </p>
+                      </div>
+                      <p class="hero-photo-ho">HO: Ram Ram Bank, Aliganj</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kinetic Ticker of All 13 Listed Lucknow Neighborhood Branches -->
+        <div
+          class="ticker-band"
+          aria-label="Olympia Ofitzone Lucknow centers ticker"
+        >
+          <div class="animate-marquee ticker-track" id="lucknow-ticker-track"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Training Menu Highlights -->
+      <section id="programs" class="programs-section">
+        <div class="container-1280">
+          <div class="programs-grid">
+            <div class="programs-left reveal">
+              <p class="eyebrow-ochre">Training Menu Highlights</p>
+              <h2 class="section-heading-dark">Programs built for real progress.</h2>
+              <p class="section-lead-dark programs-lead">
+                Whether you are lifting for your first semester, conditioning for athletic
+                season, or building long-term strength, every center offers structured zones.
+              </p>
+
+              <div
+                class="program-tablist"
+                id="program-tablist"
+                role="tablist"
+                aria-label="Training programs"
+              >
+                <span class="program-active-pill" id="program-active-pill" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="programs-right">
+              <div class="program-stage">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 180 180"
+                  class="program-stage__orbit animate-spin-slow"
+                >
+                  <circle
+                    cx="90"
+                    cy="90"
+                    r="72"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.2"
+                    stroke-dasharray="4 7"
+                  />
+                  <circle cx="90" cy="90" r="48" fill="none" stroke="currentColor" stroke-width="1" />
+                  <circle cx="90" cy="18" r="4.5" fill="#C83226" fill-opacity="0.6" />
+                </svg>
+
+                <div id="program-detail-mount" class="program-detail"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Real Spaces Gallery (Light Contrast Band) -->
+      <section id="gallery" class="gallery-section">
+        <div class="gallery-band">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 240 120"
+            class="gallery-wave-accent animate-float-gentle"
+          >
+            <path
+              d="M 10 60 Q 45 18, 80 60 T 150 60 T 225 60"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              class="wave-accent-path"
+            />
+            <circle cx="225" cy="60" r="4.5" fill="#C83226" fill-opacity="0.6" />
+          </svg>
+
+          <div class="gallery-header">
+            <div class="gallery-intro">
+              <p class="eyebrow-light">Real Spaces Across Lucknow</p>
+              <h2 class="section-heading-light">Inside Olympia Ofitzone.</h2>
+              <p class="section-lead-light">
+                Every photograph below is captured inside our actual Lucknow training
+                floors—warm wood finishes, commercial strength rigs, and calm spaces you
+                will look forward to visiting every morning.
+              </p>
+            </div>
+
+            <div
+              class="gallery-filter-bar"
+              id="gallery-filter-bar"
+              role="tablist"
+              aria-label="Filter gallery by space type"
+            >
+              <span class="gallery-filter-pill" id="gallery-filter-pill" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+
+        <!-- Accessible Photo Lightbox Modal -->
+        <div
+          id="gallery-lightbox"
+          class="lightbox-backdrop is-hidden"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Gallery photo preview"
+        >
+          <div class="lightbox-dialog" id="lightbox-dialog">
+            <div class="lightbox-header">
+              <div>
+                <p class="lightbox-meta" id="lightbox-meta"></p>
+                <h3 class="lightbox-title" id="lightbox-title"></h3>
+              </div>
+              <button
+                type="button"
+                id="lightbox-close-btn"
+                class="lightbox-close"
+                aria-label="Close photo lightbox"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M18 6 6 18" />
+                  <path d="m6 6 12 12" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="lightbox-media" id="lightbox-media">
+              <img id="lightbox-img" alt="" class="lightbox-img" loading="eager" referrerpolicy="no-referrer" />
+            </div>
+
+            <div class="lightbox-footer">
+              <p class="lightbox-caption" id="lightbox-caption"></p>
+              <div class="lightbox-controls">
+                <button
+                  type="button"
+                  id="lightbox-prev-btn"
+                  class="lightbox-nav-btn"
+                  aria-label="Previous photo"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m15 18-6-6 6-6" />
+                  </svg>
+                </button>
+                <span class="lightbox-counter" id="lightbox-counter">1 / 8</span>
+                <button
+                  type="button"
+                  id="lightbox-next-btn"
+                  class="lightbox-nav-btn"
+                  aria-label="Next photo"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m9 18 6-6-6-6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: Our Story & Core Leadership -->
+      <section id="story" class="story-section">
+        <div class="container-1280">
+          <div class="story-intro reveal">
+            <p class="eyebrow-ochre">Our Story · Since 2000</p>
+            <h2 class="section-heading-dark">
+              Twenty-six years of transforming lives in Lucknow.
+            </h2>
+          </div>
+
+          <div class="story-bento-grid">
+            <!-- Left Bento Card: Founder Portrait, Rotating Stamp & Animated Counters -->
+            <div class="story-card reveal">
+              <div class="founder-grid">
+                <div class="founder-portrait-col">
+                  <div class="founder-portrait-frame">
+                    <img
+                      src="./assets/images/story_1.jpg"
+                      alt="Olympia Ofitzone Founder portrait in Lucknow"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                      data-safe-img
+                      class="founder-portrait-img"
+                    />
+                  </div>
+                  <div class="founder-stamp-pos">
+                    <div
+                      class="rotating-stamp rotating-stamp--light rotating-stamp--compact"
+                      aria-hidden="true"
+                    >
+                      <svg viewBox="0 0 120 120" class="rotating-stamp__svg animate-spin-slow">
+                        <defs>
+                          <path
+                            id="stamp-circle-26plus-light"
+                            d="M 60, 60 m -43, 0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0"
+                          />
+                        </defs>
+                        <text
+                          fill="currentColor"
+                          font-size="10.2"
+                          font-weight="600"
+                          letter-spacing="2.3"
+                          class="rotating-stamp__text"
+                        >
+                          <textPath href="#stamp-circle-26plus-light">
+                            LIVE HEALTHY • SINCE 2000 • LUCKNOW •
+                          </textPath>
+                        </text>
+                      </svg>
+                      <div class="rotating-stamp__center">
+                        <span class="rotating-stamp__top">26+</span>
+                        <span class="rotating-stamp__bottom">YRS</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="founder-copy-col">
+                  <p class="eyebrow-sage">Rooted in Lucknow · Live Healthy With Us</p>
+                  <h3 class="founder-title">
+                    From one floor in 2000 to the city's largest club network.
+                  </h3>
+                  <p class="founder-para">
+                    Olympia Fitness Zone (OFITZONE) began its journey in 2000 as a
+                    single health and fitness centre in Lucknow, India. Today, we are
+                    proud to serve over 25,000+ members across 18 centers.
+                  </p>
+                  <p class="founder-para">
+                    Guided by our founding vision of transforming lives, we keep training
+                    approachable, calm, and results-driven for every generation.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Animated Quantitative Proof Strip -->
+              <div class="story-stats">
+                <div>
+                  <p class="story-stat__val">
+                    <span data-counter="2000" data-duration="900">2000</span>
+                  </p>
+                  <p class="story-stat__label">Year Founded</p>
+                </div>
+                <div>
+                  <p class="story-stat__val">
+                    <span data-counter="25" data-suffix="K+" data-duration="1000">25K+</span>
+                  </p>
+                  <p class="story-stat__label">Members Served</p>
+                </div>
+                <div>
+                  <p class="story-stat__val">
+                    <span data-counter="18" data-duration="950">18</span>
+                  </p>
+                  <p class="story-stat__label">Lucknow Centers</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Bento Card: Animated Heritage Timeline & Core Leadership -->
+            <div class="story-card reveal" data-reveal-delay="80">
+              <div>
+                <p class="eyebrow-ochre">Heritage Timeline</p>
+                <div class="timeline-list" id="milestones-list">
+                  <span class="timeline-rail" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <div class="leadership-block">
+                <div class="leadership-header">
+                  <p class="eyebrow-sage">Our Core Leadership Team</p>
+                  <span class="leadership-sub">Lucknow Network</span>
+                </div>
+                <div class="leadership-grid" id="leadership-grid"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: Playful Draggable Fanned Review Deck -->
+      <section class="reviews-section">
+        <div class="container-1100">
+          <div class="reviews-header">
+            <p class="reviews-eyebrow">Member Voices · Lucknow Community</p>
+            <h2 class="section-heading-dark">What members are saying</h2>
+            <p class="reviews-hint">
+              Drag a card left or right, or tap the arrows to flip through stories
+            </p>
+          </div>
+
+          <div class="reviews-stage">
+            <button
+              type="button"
+              id="review-prev-desktop"
+              class="deck-arrow-desktop"
+              aria-label="Previous member review"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+
+            <div class="review-deck" id="review-deck" data-testid="review-deck"></div>
+
+            <button
+              type="button"
+              id="review-next-desktop"
+              class="deck-arrow-desktop"
+              aria-label="Next member review"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+
+            <div class="deck-mobile-controls">
+              <button
+                type="button"
+                id="review-prev-mobile"
+                class="deck-arrow-mobile"
+                aria-label="Previous member review"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m15 18-6-6 6-6" />
+                </svg>
+              </button>
+              <span class="deck-mobile-count" id="review-mobile-count">3 / 5</span>
+              <button
+                type="button"
+                id="review-next-mobile"
+                class="deck-arrow-mobile"
+                aria-label="Next member review"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: Interactive Lucknow Centers Map, Inspector & Directory -->
+      <section id="centers" class="centers-section">
+        <div class="container-1320">
+          <div class="centers-top">
+            <div class="centers-intro">
+              <p class="eyebrow-ochre">18-Center Lucknow Network · 13 Listed Branches</p>
+              <h2 class="section-heading-dark">Find your nearest Olympia Ofitzone.</h2>
+              <p class="section-lead-dark">
+                Explore our listed Lucknow centers on the map below—inspect real gym
+                photos, addresses, direct branch numbers, and Google Maps directions.
+              </p>
+            </div>
+
+            <div class="centers-search-wrap">
+              <label for="center-search" class="sr-only">
+                Search Lucknow centers by locality or pincode
+              </label>
+              <div class="search-box">
+                <svg
+                  class="search-box__icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  id="center-search"
+                  type="search"
+                  class="search-box__input"
+                  placeholder="Search Aliganj, Indira Nagar, BBD..."
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone Filter Tabs -->
+          <div
+            class="zone-tablist"
+            id="zone-tablist"
+            role="tablist"
+            aria-label="Filter centers by Lucknow zone"
+          >
+            <span class="zone-active-pill" id="zone-active-pill" aria-hidden="true"></span>
+          </div>
+
+          <!-- Map + Active Center Inspector Split -->
+          <div class="centers-split">
+            <div class="map-panel">
+              <div class="map-panel__header">
+                <div>
+                  <h3 class="map-panel__title">Lucknow Club Network Map</h3>
+                  <p class="map-panel__sub">
+                    Click any neighborhood marker to inspect its floor &amp; contact details
+                  </p>
+                </div>
+                <span class="map-panel__shown" id="map-shown-count">13 shown</span>
+              </div>
+
+              <!-- Interactive Geo-Canvas -->
+              <div class="map-canvas" id="lucknow-map" data-testid="lucknow-map">
+                <svg viewBox="0 0 100 72" class="map-svg" aria-hidden="true">
+                  <defs>
+                    <pattern id="lucknow-grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                      <path
+                        d="M 10 0 L 0 0 0 10"
+                        fill="none"
+                        stroke="#1E1B17"
+                        stroke-width="0.35"
+                      />
+                    </pattern>
+                  </defs>
+                  <rect width="100" height="72" fill="url(#lucknow-grid)" />
+
+                  <!-- Gomti River with flowing current dashes -->
+                  <path
+                    d="M 2 52 C 18 54, 28 60, 44 63 C 58 65, 70 59, 82 67 C 90 71, 96 70, 100 68"
+                    fill="none"
+                    stroke="#283536"
+                    stroke-width="3.4"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M 2 52 C 18 54, 28 60, 44 63 C 58 65, 70 59, 82 67 C 90 71, 96 70, 100 68"
+                    fill="none"
+                    stroke="#4B6B6E"
+                    stroke-width="0.75"
+                    stroke-dasharray="1.8 2.2"
+                    class="animate-river-flow"
+                  />
+
+                  <!-- Major Corridors -->
+                  <path d="M 14 14 L 35 34 L 46 65" fill="none" stroke="#2D2721" stroke-width="1.2" />
+                  <path
+                    d="M 22 44 C 38 35, 56 32, 74 44 C 82 49, 86 56, 86 68"
+                    fill="none"
+                    stroke="#332C25"
+                    stroke-width="1.1"
+                  />
+                  <path d="M 48 56 L 74 46 L 95 36" fill="none" stroke="#2D2721" stroke-width="1.2" />
+                  <path d="M 50 40 L 60 12" fill="none" stroke="#2A241E" stroke-width="0.9" />
+
+                  <!-- Geographic Corridor Labels -->
+                  <text x="4" y="10" fill="#5C554C" font-size="2.2" font-family="sans-serif">
+                    Sitapur Rd / IIM
+                  </text>
+                  <text x="44" y="9" fill="#5C554C" font-size="2.2" font-family="sans-serif">
+                    Jankipuram North
+                  </text>
+                  <text x="77" y="22" fill="#5C554C" font-size="2.2" font-family="sans-serif">
+                    Faizabad Rd
+                  </text>
+                  <text x="6" y="67" fill="#486062" font-size="2.2" font-family="sans-serif">
+                    Gomti River
+                  </text>
+                </svg>
+
+                <!-- 13 Interactive Pin Buttons mounted dynamically -->
+                <div id="map-pins-mount"></div>
+              </div>
+
+              <div class="map-legend">
+                <span>
+                  Head Office: Ram Ram Bank, Aliganj · 13 listed Lucknow branches plotted
+                </span>
+                <span class="map-legend__right">Lucknow, UP · 18-Center Network</span>
+              </div>
+            </div>
+
+            <!-- Active Center Inspector Card -->
+            <div class="inspector-panel" id="center-inspector-mount"></div>
+          </div>
+
+          <!-- 13-Center Quick Switcher Directory -->
+          <div class="directory-grid" id="centers-directory-grid"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: Final Warm CTA Card & Validated Enquiry Form -->
+      <section id="contact" class="contact-section">
+        <div class="contact-card cta-earth-gradient">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 220 220"
+            class="contact-orbit-accent animate-spin-slow"
+          >
+            <circle
+              cx="110"
+              cy="110"
+              r="92"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.2"
+              stroke-dasharray="5 8"
+            />
+            <circle cx="110" cy="110" r="62" fill="none" stroke="currentColor" stroke-width="1" />
+            <circle cx="110" cy="18" r="5" fill="#C83226" fill-opacity="0.6" />
+          </svg>
+
+          <div class="contact-grid">
+            <!-- Direct Channels -->
+            <div class="contact-left">
+              <p class="contact-eyebrow">Contact Us · Membership &amp; Training Enquiry</p>
+              <h2 class="contact-title">Get in touch with us.</h2>
+              <p class="contact-lead">
+                Have questions about timings, coaching, or joining one of our 18
+                Lucknow centers? Send an enquiry and our front desk will connect with
+                you directly.
+              </p>
+
+              <div class="contact-channels">
+                <a
+                  href="tel:+919307413571"
+                  class="contact-channel-link contact-channel-link--phone font-mono"
+                >
+                  <svg
+                    class="contact-channel-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                  <span>+91 93074 13571 (Head Office)</span>
+                </a>
+
+                <a
+                  href="https://instagram.com/ofitzone_official"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-channel-link contact-channel-link--ig"
+                >
+                  <svg
+                    class="contact-channel-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                  <span>@ofitzone_official</span>
+                </a>
+
+                <a
+                  href="mailto:ofitzone@gmail.com"
+                  class="contact-channel-link contact-channel-link--mail"
+                >
+                  <svg
+                    class="contact-channel-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>ofitzone@gmail.com</span>
+                </a>
+
+                <p class="contact-channel-addr">
+                  <svg
+                    class="contact-channel-icon"
+                    style="margin-top: 2px"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                    />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>
+                    KDT Plaza, Ram Ram Bank Chauraha, Sector Q, Aliganj, Lucknow, Uttar Pradesh
+                    226024
+                  </span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Interactive Enquiry Form Box -->
+            <div class="contact-right">
+              <div class="form-panel">
+                <!-- Enquiry Form -->
+                <form id="enquiry-form" class="enquiry-form" novalidate>
+                  <div class="form-header">
+                    <h3 class="form-title">Send an Enquiry</h3>
+                    <span class="form-subtitle">Quick callback</span>
+                  </div>
+
+                  <div class="form-row-2">
+                    <div>
+                      <label for="trial-name" class="field-label">Full Name</label>
+                      <input
+                        id="trial-name"
+                        name="fullName"
+                        type="text"
+                        placeholder="e.g. Aarav Verma"
+                        class="field-input"
+                      />
+                      <p id="error-fullName" role="alert" class="field-error is-hidden"></p>
+                    </div>
+
+                    <div>
+                      <label for="trial-phone" class="field-label">Mobile Number (India)</label>
+                      <input
+                        id="trial-phone"
+                        name="phone"
+                        type="tel"
+                        placeholder="+91 98XXX XXXXX"
+                        class="field-input font-mono"
+                      />
+                      <p id="error-phone" role="alert" class="field-error is-hidden"></p>
+                    </div>
+                  </div>
+
+                  <div class="form-row-2">
+                    <div>
+                      <label for="trial-center" class="field-label">Preferred Lucknow Center</label>
+                      <select id="trial-center" name="centerId" class="field-select"></select>
+                      <p id="error-centerId" role="alert" class="field-error is-hidden"></p>
+                    </div>
+
+                    <div>
+                      <label for="enquiry-goal" class="field-label">Enquiry Topic</label>
+                      <select id="enquiry-goal" name="goal" class="field-select"></select>
+                      <p id="error-goal" role="alert" class="field-error is-hidden"></p>
+                    </div>
+                  </div>
+
+                  <div>
+                    <span class="time-slots-label">Preferred Training Window</span>
+                    <div class="time-slots-grid" id="time-slots-grid">
+                      <span class="time-slot-pill" id="time-slot-pill" aria-hidden="true"></span>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="submit-btn spring-btn">Send Enquiry</button>
+                </form>
+
+                <!-- Confirmation View -->
+                <div
+                  id="enquiry-confirmation"
+                  class="confirmation-view is-hidden"
+                  data-testid="booking-confirmation"
+                >
+                  <div class="confetti-origin" id="confetti-origin" aria-hidden="true"></div>
+                  <div class="confirmation-badge confirmation-check-pop">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                  </div>
+                  <h3 class="confirmation-title">Your enquiry has been received.</h3>
+                  <p class="confirmation-copy">
+                    Thank you,
+                    <span class="confirmation-highlight" id="confirm-name"></span>. Our team at
+                    <span class="confirmation-highlight" id="confirm-center"></span>
+                    will reach out shortly regarding
+                    <span class="confirmation-topic" id="confirm-goal"></span>
+                    (<span id="confirm-time"></span>).
+                  </p>
+                  <div class="confirmation-branch-box">
+                    <p class="confirmation-branch-name" id="confirm-branch-name"></p>
+                    <p class="confirmation-branch-addr" id="confirm-branch-addr"></p>
+                    <p class="confirmation-branch-phone" id="confirm-branch-phone"></p>
+                  </div>
+                  <div class="confirmation-actions">
+                    <a
+                      id="confirm-whatsapp-link"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-wa-primary spring-btn"
+                    >
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                      </svg>
+                      Continue on WhatsApp
+                    </a>
+                    <button
+                      type="button"
+                      id="reset-enquiry-btn"
+                      class="btn-reset-enquiry spring-btn"
+                    >
+                      Send another enquiry
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- SECTION 9: Dark Split Footer -->
+    <footer class="site-footer">
+      <div class="container-1280">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <span class="olympia-brand">
+              <svg
+                viewBox="0 0 100 100"
+                class="olympia-emblem olympia-emblem--md"
+                role="img"
+                aria-label="Olympia Ofitzone emblem"
+              >
+                <rect width="100" height="100" rx="16" fill="#141312" />
+                <path
+                  d="M 24 43 C 26 20 37 11 50 11 C 63 11 74 20 76 43 L 64 43 C 62 28 57 22 50 22 C 43 22 38 28 36 43 Z"
+                  fill="#E11D1D"
+                />
+                <path
+                  d="M 24 57 C 26 80 37 89 50 89 C 63 89 74 80 76 57 L 64 57 C 62 72 57 78 50 78 C 43 78 38 72 36 57 Z"
+                  fill="#E11D1D"
+                />
+                <text
+                  x="50"
+                  y="55.5"
+                  text-anchor="middle"
+                  fill="#FFFFFF"
+                  font-size="14.5"
+                  font-weight="800"
+                  font-family="Georgia, 'Times New Roman', serif"
+                  letter-spacing="0.8"
+                >
+                  OFITZONE
+                </text>
+              </svg>
+              <span class="olympia-wordmark olympia-wordmark--md">OLYMPIA OFITZONE</span>
+            </span>
+            <p class="footer-desc">
+              Olympia Fitness Zone (OFITZONE) — Lucknow's largest health and
+              fitness network since 2000. Live healthy with us across 18 centers in
+              Lucknow.
+            </p>
+            <p class="footer-ho">
+              HO: KDT Plaza, Ram Ram Bank Chauraha, Sector Q, Aliganj, Lucknow, Uttar Pradesh 226024
+            </p>
+          </div>
+
+          <div class="footer-explore-col">
+            <p class="footer-col-title">Explore</p>
+            <ul class="footer-link-list">
+              <li><a href="#programs" class="footer-link">Training Programs</a></li>
+              <li><a href="#gallery" class="footer-link">Club Gallery</a></li>
+              <li><a href="#story" class="footer-link">Our Story &amp; Core</a></li>
+              <li><a href="#centers" class="footer-link">Lucknow Centers</a></li>
+              <li><a href="#contact" class="footer-link">Enquire Now</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-connect-col">
+            <p class="footer-col-title">Connect</p>
+            <ul class="footer-link-list">
+              <li>
+                <a href="tel:+919307413571" class="footer-link font-mono">+91 93074 13571</a>
+              </li>
+              <li>
+                <a href="mailto:ofitzone@gmail.com" class="footer-link">ofitzone@gmail.com</a>
+              </li>
+              <li>
+                <a
+                  href="https://instagram.com/ofitzone_official"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-link"
+                >
+                  Instagram · @ofitzone_official
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/919307413571?text=Hi%20Olympia%20Ofitzone%2C%20I%20would%20like%20to%20enquire%20about%20membership%20and%20training."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-link"
+                >
+                  WhatsApp Desk
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="footer-year">2026</span> OLYMPIA OFITZONE. All rights reserved.</p>
+          <p>Mon – Sat: 5:30 AM – 10:00 PM · Sun: 6:30 AM – 1:00 PM</p>
+        </div>
+      </div>
+    </footer>
+
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/utils.js"></script>
+    <script defer src="./js/motion.js"></script>
+    <script defer src="./js/app.js"></script>
+  </body>
+</html>
